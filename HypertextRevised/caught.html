@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bad Ending | Cat and Mouse</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="caught" data-scene="impact">
+    <header class="topbar">
+        <a class="brand" href="index.html">Cat <i>&amp;</i> Mouse</a>
+        <span class="series">an interactive story</span>
+        <a class="restart" href="index.html">↺ Start over</a>
+    </header>
+    <main class="storybook">
+        <section class="picture" aria-label="Scene illustration">
+            <div class="artwork">
+                <img class="scene-image" src="images/Caughtpage.webp" alt="A giant black cat paw has caught the mouse.">
+                <div class="effects" aria-hidden="true"></div>
+            </div>
+            <button class="art-button" type="button" hidden>Replay the impact</button>
+            <p class="reaction" aria-live="polite"></p>
+        </section>
+        <article class="story">
+            <p class="chapter">An unfortunate decision</p>
+            <h1>YOU RUN!</h1>
+            <div class="story-text">
+          <p>The second the cat looks away, you make a run for it.</p>
+          <p>For a moment, you think your plan worked.</p>
+          <p>Then the cat notices.</p>
+          <p>Apparently, cats are much faster than mice.</p>
+          <p>Your escape attempt lasts approximately three seconds.</p>
+          <h2>The cat catches you.</h2>
+          <h2 class="ending">GAME OVER</h2>
+            </div>
+            <nav class="choices" aria-label="Story choices">
+          <a class="choice" href="index.html">Try again<span aria-hidden="true"> →</span></a>
+            </nav>
+        </article>
+    </main>
+    <footer>Every little choice changes the story.</footer>
+</body>
+</html>

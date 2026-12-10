@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cat&#x27;s Belly | Cat and Mouse</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="belly" data-scene="tickle">
+    <header class="topbar">
+        <a class="brand" href="index.html">Cat <i>&amp;</i> Mouse</a>
+        <span class="series">an interactive story</span>
+        <a class="restart" href="index.html">↺ Start over</a>
+    </header>
+    <main class="storybook">
+        <section class="picture" aria-label="Scene illustration">
+            <div class="artwork">
+                <img class="scene-image" src="images/BellyPage.webp" alt="The mouse is trapped inside the sleeping black cat.">
+                <div class="effects" aria-hidden="true"></div>
+            </div>
+            <button class="art-button" type="button" hidden>Tickle the cat (0/3)</button>
+            <p class="reaction" aria-live="polite"></p>
+        </section>
+        <article class="story">
+            <p class="chapter">Inside the belly</p>
+            <h1>You Are in the Cat&#x27;s Belly.</h1>
+            <div class="story-text">
+          <p>This is definitely not where you expected to be today.</p>
+          <p>It is dark. It is gross. You would really like to leave.</p>
+          <p>Somehow, you are still alive.</p>
+          <p>Maybe you still have a chance to escape.</p>
+          <h2>What do you do?</h2>
+            </div>
+            <nav class="choices" aria-label="Story choices">
+          <a class="choice" href="poop.html">1. Remain completely still<span aria-hidden="true"> →</span></a>
+          <a class="choice" href="escape.html">2. Tickle the cat&#x27;s belly<span aria-hidden="true"> →</span></a>
+            </nav>
+        </article>
+    </main>
+    <footer>Every little choice changes the story.</footer>
+</body>
+</html>

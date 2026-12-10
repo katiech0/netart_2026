@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat and Mouse | Cat and Mouse</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="index" data-scene="cheese">
+    <header class="topbar">
+        <a class="brand" href="index.html">Cat <i>&amp;</i> Mouse</a>
+        <span class="series">an interactive story</span>
+        <a class="restart" href="index.html">↺ Start over</a>
+    </header>
+    <main class="storybook">
+        <section class="picture" aria-label="Scene illustration">
+            <div class="artwork">
+                <img class="scene-image" src="images/IndexPage.webp" alt="A tiny gray mouse notices a suspicious piece of cheese.">
+                <div class="effects" aria-hidden="true"></div>
+            </div>
+            <button class="art-button" type="button" hidden>Approach the cheese</button>
+            <p class="reaction" aria-live="polite"></p>
+        </section>
+        <article class="story">
+            <p class="chapter">The beginning</p>
+            <h1>Cat and Mouse</h1>
+            <div class="story-text">
+          <h2>You are a mouse.</h2>
+          <p>You are a tiny mouse wandering around a house looking for food. So far, everything seems peaceful.</p>
+          <p>You find a suspicious piece of cheese sitting in the middle of the floor. You walk toward it.</p>
+            </div>
+            <nav class="choices" aria-label="Story choices">
+          <a class="choice" href="cat.html">Approach the cheese<span aria-hidden="true"> →</span></a>
+            </nav>
+        </article>
+    </main>
+    <footer>Every little choice changes the story.</footer>
+</body>
+</html>

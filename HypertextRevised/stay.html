@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stay Still | Cat and Mouse</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="stay" data-scene="fly">
+    <header class="topbar">
+        <a class="brand" href="index.html">Cat <i>&amp;</i> Mouse</a>
+        <span class="series">an interactive story</span>
+        <a class="restart" href="index.html">↺ Start over</a>
+    </header>
+    <main class="storybook">
+        <section class="picture" aria-label="Scene illustration">
+            <div class="artwork">
+                <img class="scene-image" src="images/StayPage.webp" alt="A fly distracts the black cat while the mouse sits still.">
+                <div class="effects" aria-hidden="true"></div>
+            </div>
+            <button class="art-button" type="button" hidden>Make the fly buzz</button>
+            <p class="reaction" aria-live="polite"></p>
+        </section>
+        <article class="story">
+            <p class="chapter">The staring contest</p>
+            <h1>You Stay Completely Still...</h1>
+            <div class="story-text">
+          <p>You decide not to run.</p>
+          <p>The cat slowly walks closer to you.</p>
+          <p>You don&#x27;t move.</p>
+          <p>The cat stares at you.</p>
+          <p>You stare back at the cat.</p>
+          <p>Neither of you moves.</p>
+          <p>Suddenly, a fly buzzes past the cat&#x27;s face.</p>
+          <p>The cat looks away.</p>
+          <h2>This might be your chance...</h2>
+            </div>
+            <nav class="choices" aria-label="Story choices">
+          <a class="choice" href="caught.html">1. RUN NOW!<span aria-hidden="true"> →</span></a>
+          <a class="choice" href="friends.html">2. Remain completely still<span aria-hidden="true"> →</span></a>
+            </nav>
+        </article>
+    </main>
+    <footer>Every little choice changes the story.</footer>
+</body>
+</html>

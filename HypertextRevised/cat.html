@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Cat Approaches | Cat and Mouse</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="cat" data-scene="loom">
+    <header class="topbar">
+        <a class="brand" href="index.html">Cat <i>&amp;</i> Mouse</a>
+        <span class="series">an interactive story</span>
+        <a class="restart" href="index.html">↺ Start over</a>
+    </header>
+    <main class="storybook">
+        <section class="picture" aria-label="Scene illustration">
+            <div class="artwork">
+                <img class="scene-image" src="images/CatPage.webp" alt="A large black cat looms over the mouse and the cheese.">
+                <div class="effects" aria-hidden="true"></div>
+            </div>
+            <button class="art-button" type="button" hidden>Look at the cat</button>
+            <p class="reaction" aria-live="polite"></p>
+        </section>
+        <article class="story">
+            <p class="chapter">An unexpected visitor</p>
+            <h1>A SCARY CAT APPROACHES...</h1>
+            <div class="story-text">
+          <p>Just as you are about to reach the cheese, you hear something behind you.</p>
+          <p>You slowly turn around.</p>
+          <p>A giant black cat is staring directly at you.</p>
+          <p>It begins walking toward you.</p>
+          <h2>What do you do?</h2>
+            </div>
+            <nav class="choices" aria-label="Story choices">
+          <a class="choice" href="run.html">1. RUN IMMEDIATELY!<span aria-hidden="true"> →</span></a>
+          <a class="choice" href="stay.html">2. Stay completely still...<span aria-hidden="true"> →</span></a>
+            </nav>
+        </article>
+    </main>
+    <footer>Every little choice changes the story.</footer>
+</body>
+</html>

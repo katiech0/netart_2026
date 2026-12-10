@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escape! | Cat and Mouse</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="escape" data-scene="cough">
+    <header class="topbar">
+        <a class="brand" href="index.html">Cat <i>&amp;</i> Mouse</a>
+        <span class="series">an interactive story</span>
+        <a class="restart" href="index.html">↺ Start over</a>
+    </header>
+    <main class="storybook">
+        <section class="picture" aria-label="Scene illustration">
+            <div class="artwork">
+                <img class="scene-image" src="images/EscapePage.webp" alt="A very unhappy mouse is covered in blue drool.">
+                <div class="effects" aria-hidden="true"></div>
+            </div>
+            <button class="art-button" type="button" hidden>Make the cat cough</button>
+            <p class="reaction" aria-live="polite"></p>
+        </section>
+        <article class="story">
+            <p class="chapter">A narrow escape</p>
+            <h1>You Tickle the Cat&#x27;s Belly!</h1>
+            <div class="story-text">
+          <p>You start moving around and tickling the inside of the cat&#x27;s belly.</p>
+          <p>Suddenly, you hear the cat start coughing.</p>
+          <p>COUGH!</p>
+          <p>COUGH!</p>
+          <p>COUGH!</p>
+          <h2 class="ending">BLEHHH!</h2>
+          <p>The cat spits you out like a hairball.</p>
+          <p>You land on the floor.</p>
+          <p>Somehow, you survived!</p>
+          <p>There is only one problem...</p>
+          <p>You are standing directly in front of the cat again.</p>
+            </div>
+            <nav class="choices" aria-label="Story choices">
+          <a class="choice" href="cat.html">Return to the cat<span aria-hidden="true"> →</span></a>
+            </nav>
+        </article>
+    </main>
+    <footer>Every little choice changes the story.</footer>
+</body>
+</html>
